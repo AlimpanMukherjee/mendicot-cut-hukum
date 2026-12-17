@@ -1,0 +1,6 @@
+{
+  "name": "Mendicot",
+  "description": "The Classic Indian Card Game — Cut Hukum multiplayer card game frontend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

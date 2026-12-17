@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: mendicot-cut-hukum
+    runtime: node
+    plan: free
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+
